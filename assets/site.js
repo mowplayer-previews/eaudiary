@@ -37,7 +37,7 @@
       hint.textContent = '';
       var ranked = Object.keys(score).sort(function (a, b) { return score[b] - score[a]; });
       var top = ranked[0], second = ranked[1], r = R[top];
-      var html = '<img src="/assets/img/finder.jpg" alt="" width="1200" height="750"><div class="in"><span class="eyebrow">Your fragrance family</span><h2>' + esc(r.name) + '</h2><p>' + esc(r.blurb) + '</p>';
+      var html = '<img src="' + (window.SCC_FINDER_IMG||'') + '" alt="" width="1200" height="520"><div class="in"><span class="kicker">Your fragrance family</span><h2>' + esc(r.name) + '</h2><p>' + esc(r.blurb) + '</p>';
       if (second && R[second]) html += '<p><strong>Runner-up:</strong> ' + esc(R[second].name) + '. Try blends of ' + esc(r.name.toLowerCase()) + ' and ' + esc(R[second].name.toLowerCase()) + ' notes.</p>';
       if (r.notes.length) html += '<h3>Notes to explore</h3><ul>' + r.notes.map(function (n) { return '<li><a href="' + n.url + '">' + esc(n.name) + '</a></li>'; }).join('') + '</ul>';
       if (r.reads.length) html += '<h3>Read next</h3><ul>' + r.reads.map(function (x) { return '<li><a href="' + x.u + '">' + esc(x.t) + '</a></li>'; }).join('') + '</ul>';
