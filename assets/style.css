@@ -130,7 +130,7 @@ nav.primary a{padding:6px 0;border-bottom:1px solid transparent}nav.primary a.on
 .post section h2{margin:12px 0 14px;font-family:var(--serif);font-weight:500;font-size:clamp(30px,3.2vw,38px);line-height:1.08}
 .post section h2 span{display:block;font-family:var(--sans);font-size:12px;letter-spacing:.24em;color:var(--gold-d);margin-bottom:8px}
 .post section p{margin:0 0 16px;font-size:18px;line-height:1.85;color:var(--ink2)}
-.post section:first-of-type p:first-of-type::first-letter{font-family:var(--serif);float:left;font-size:72px;line-height:.85;padding:6px 10px 0 0;color:var(--wine)}
+#part-1 p:first-of-type::first-letter{font-family:var(--serif);float:left;font-size:72px;line-height:.85;padding:6px 10px 0 0;color:var(--wine)}
 .tip{background:var(--ink);color:#EDE5DC;padding:30px 32px;display:flex;flex-direction:column;gap:10px}
 .tip .lbl{color:#E7CF9F}
 .tip p{margin:0;font-family:var(--serif);font-size:25px;line-height:1.4;font-style:italic;color:#fff}
