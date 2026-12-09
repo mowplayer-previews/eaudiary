@@ -1,14 +1,12 @@
 /*
- * EauDiary — ads setup
- * Loads in the <head> of EVERY page. Edit only this file to change ad code site-wide.
- * Add Mowplayer (or other) script URLs to `scripts`. Set `enabled: true` to show the reserved slots.
- * Slots: scc-home-leaderboard, scc-article-incontent, scc-article-sidebar, scc-finder-leaderboard
+ * EauDiary — ads setup (loads in the <head> of EVERY page).
+ * Mowplayer tags: these are the only ad scripts for this site.
  */
 window.SCC_ADS = {
   enabled: false,
   scripts: [
-    // 'https://ejs2.mowplayer.com/XXXXXXXXXXXX/mow.js',
-    // 'https://ejs.mowplayer.com/js/player/XXXXXXXXXX.js',
+    'https://ejs2.mowplayer.com/951068652740/gam.js',
+    'https://ejs.mowplayer.com/js/player/mTkEZkWlBe.js'
   ],
   setup: function () {}
 };
