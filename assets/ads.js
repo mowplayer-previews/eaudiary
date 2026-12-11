@@ -5,7 +5,7 @@
 window.SCC_ADS = {
   enabled: false,
   scripts: [
-    'https://ejs2.mowplayer.com/951068652740/gam.js',
+    'https://ejs2.mowplayer.com/951068652740/mow.js',
     'https://ejs.mowplayer.com/js/player/mTkEZkWlBe.js'
   ],
   setup: function () {}
