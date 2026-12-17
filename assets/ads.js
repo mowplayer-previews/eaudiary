@@ -1,3 +1,5 @@
+/* Google tag (Analytics) */
+(function(w,d,id){w.dataLayer=w.dataLayer||[];function gtag(){w.dataLayer.push(arguments);}w.gtag=w.gtag||gtag;gtag('js',new Date());var s=d.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtm.js?id='+id;(d.head||d.documentElement).appendChild(s);})(window,document,'GTM-5TRWBDNJ');
 /*
  * EauDiary — ads setup (loads in the <head> of EVERY page).
  * Mowplayer tags: these are the only ad scripts for this site.
